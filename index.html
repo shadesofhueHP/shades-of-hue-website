@@ -220,12 +220,26 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .contact-row h3{font-size:24px;margin-bottom:8px}
 .contact-row p{color:var(--muted);font-size:15px}
 .contact-row .go{color:var(--pink);font-weight:900;display:block;margin-top:12px;font-size:15px;word-break:break-word}
+.makeup-moment{margin-top:18px;border:1.5px solid var(--line);border-radius:26px;padding:32px 36px;display:grid;grid-template-columns:.95fr 1.05fr;gap:26px 52px;align-items:center;background:#fff}
+.makeup-moment .kicker{color:var(--pink);margin-bottom:10px}
+.makeup-moment h3{font-size:clamp(28px,3.4vw,38px);line-height:1.08}
+.makeup-moment h3 em{color:var(--pink)}
+.makeup-moment .copy p{color:#454c74;font-size:16.5px;margin-top:14px}
+.makeup-moment .copy p b{color:var(--ink)}
+.makeup-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:6px 4px 22px}
+.makeup-photos figure{margin:0;background:#fff;padding:8px 8px 4px;border-radius:18px;box-shadow:0 16px 36px rgba(22,34,77,.15);transition:transform .25s ease}
+.makeup-photos figure:first-child{transform:rotate(-1.4deg)}
+.makeup-photos figure:last-child{transform:rotate(1.4deg) translateY(18px)}
+.makeup-photos img{width:100%;aspect-ratio:3/3.9;object-fit:cover;border-radius:12px}
+.makeup-photos figcaption{display:flex;align-items:center;gap:8px;padding:10px 5px 7px;font-weight:800;font-size:13.5px;line-height:1.3}
+.makeup-photos figcaption i{width:9px;height:9px;border-radius:50%;flex:0 0 9px}
 @media(max-width:900px){
+ .makeup-moment{grid-template-columns:1fr;padding:26px 24px 28px;gap:24px}
  .kit-grid,.shop-grid{grid-template-columns:1fr 1fr}
  .contact-row{grid-template-columns:1fr}
  .path{padding:22px}.path ol{display:grid;gap:12px}
 }
-@media(max-width:560px){.kit-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr;gap:12px}.shop-card{padding:14px}.shop-card h3{font-size:23px}}
+@media(max-width:560px){.kit-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr;gap:12px}.shop-card{padding:14px}.shop-card h3{font-size:23px}.makeup-photos{gap:11px;padding:4px 2px 18px}.makeup-photos figure{padding:6px 6px 3px;border-radius:14px}.makeup-photos figure:last-child{transform:rotate(1.4deg) translateY(12px)}.makeup-photos figcaption{font-size:12px;padding:8px 3px 5px;gap:6px}}
 @media(max-width:1120px){.nav nav{display:none}.nav .btn{margin-left:auto}}
 @media(max-width:900px){
  .nav nav{display:none}.nav .btn{margin-left:auto}.nav .logo{height:44px}
@@ -280,6 +294,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   <article class="step"><div class="n">2</div><h3>You get your season</h3><p>One of 16 seasons, not just “you’re an Autumn.” Plus your best neutrals, metals, makeup shades and hair direction.</p><div class="swatches" data-colors="#cdeae6,#5bbcb5,#0d8b8b,#0a5c66,#173a5e"></div></article>
   <article class="step"><div class="n">3</div><h3>You shop with it</h3><p>A physical color strip for your bag, your digital palette saved to your phone like an app, and a makeup guide made for your season. Everything you need to shop confidently on your own.</p><div class="swatches" data-colors="#f7dfae,#e8b04b,#d97a1f,#b4471a,#6e3410"></div></article>
  </div>
+ <article class="makeup-moment">
+  <div class="copy">
+   <p class="kicker">The finishing touch · end of your session</p>
+   <h3>Then we sit down at the <em>makeup table.</em></h3>
+   <p>The drapes come first, always. But once we know your season, we pull up chairs around the table and talk makeup. I have the whole setup out for you: <b>warm and cool makeup tones, season by season</b>, so you can see them side by side.</p>
+   <p>This is where it really clicks. You’ll understand <b>why</b> one shade makes you glow and another just sits there, instead of memorizing a list of products. Your makeup guide takes it all home with you.</p>
+  </div>
+  <div class="makeup-photos">
+   <figure><img src="assets/img-12-makeup-table-trays.jpg" loading="lazy" alt="Sarah laughing at the studio makeup table, clear trays of lipsticks and palettes labeled by season spread out in front of her, racks of color drapes behind"><figcaption><i style="background:#c2185b"></i>The season trays, all set out</figcaption></figure>
+   <figure><img src="assets/img-13-makeup-lipsticks.jpg" loading="lazy" alt="Sarah and a client leaning over the table together, comparing open lipsticks side by side next to her color strip"><figcaption><i style="background:#0d8b8b"></i>Lipsticks, warm next to cool</figcaption></figure>
+  </div>
+ </article>
  <div class="path">
   <p class="t">Booking is <em>easy.</em></p>
   <ol>
@@ -375,6 +401,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   <p class="intro">No stock photos, I promise. These are actual Shades of Hue parties, in living rooms and in my studio. The reveals happen one friend at a time, nobody stops smiling, and you all go home holding your seasons.</p>
  </div>
  <div class="gallery">
+  <figure><img src="assets/img-14-party-seven-women-fireplace.jpg" alt="Seven women at a house color party, four standing and three kneeling, holding up bright, warm and cool striped color flags"><figcaption><i style="background:#c4007a"></i>Seven friends, flags up, seasons found<span>At home</span></figcaption></figure>
   <figure><img src="assets/img-03-12d8fa92a3.jpg" alt="Three women in a bright living room each holding up a completely different striped color flag"><figcaption><i style="background:#d97a1f"></i>Three friends, three totally different seasons<span>At home</span></figcaption></figure>
   <figure><img src="assets/img-04-1f4786c295.jpg" alt="Four women in the studio holding their color flags and grinning"><figcaption><i style="background:#c2185b"></i>Different seasons, same big grins<span>The studio</span></figcaption></figure>
   <figure><img src="assets/img-05-700b868def.jpg" alt="Five women together in the studio showing off their deep, rich color flags"><figcaption><i style="background:#0d8b8b"></i>Five in the studio, flags up<span>The studio</span></figcaption></figure>
@@ -529,7 +556,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  <details><summary>Is shopping part of the session?</summary><p>No. Your appointment is a draping session in my studio upstairs. ENAZ downstairs makes the studio easy to find, but shopping there isn’t included. You’ll leave with your color strip, phone palette and makeup guide, ready to shop on your own anywhere.</p></details>
  <details><summary>What if my favorite color isn’t in my palette?</summary><p>Then we find your version of it. Almost every color exists in almost every season, it just changes temperature and softness. You’re not giving colors up. You’re finally getting the right ones.</p></details>
  <details><summary>Will I end up on Instagram?</summary><p>Only if you want to. I love a good reveal, but your session is yours, and nothing gets posted without your okay.</p></details>
- <details><summary>Do men book too?</summary><p>Most of my clients are women, and that is really where my heart is: the makeup, the metals, the hair, the whole thing. But men are absolutely welcome too, and knowing your colors makes shirts, jackets and even glasses so much easier.</p></details>
  <details><summary>Can I give this as a gift?</summary><p>Yes, and people do all the time. $325 covers a full session, $600 covers a session for two, or choose any amount toward a session. I personalize each certificate and email it to you to print or share.</p></details>
 </div></section>
 
