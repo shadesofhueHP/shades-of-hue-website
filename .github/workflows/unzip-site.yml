@@ -1,0 +1,28 @@
+name: Unzip website
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o shades-website-production.zip -d /tmp/extract
+          find /tmp/extract -type f | sort
+          SRC=$(dirname "$(find /tmp/extract -name index.html -printf '%d %p\n' | sort -n | head -n 1 | cut -d' ' -f2-)")
+          echo "Source: $SRC"
+          test -f "$SRC/index.html"
+          cp -a "$SRC"/. .
+          rm -rf __MACOSX .DS_Store CUTOVER.md
+          rm shades-website-production.zip
+          grep -n "private studio" index.html || echo "no private studio found"
+          grep -n "hard to shop" index.html || echo "hard to shop line absent"
+          ls -la
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Update website files from production zip"
+          git push
