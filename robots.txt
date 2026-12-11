@@ -1,0 +1,4 @@
+# Preview: change to Allow at DNS cutover
+User-agent: *
+Disallow: /
+Sitemap: https://www.shades-of-hue.com/sitemap.xml
