@@ -105,9 +105,11 @@ section{padding:78px 0}.kicker{font-weight:900;letter-spacing:.14em;text-transfo
 .seasonbtns button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 #seasonNote{font-size:17px;color:var(--muted);max-width:30em;min-height:54px}
 .checks{display:grid;gap:12px;margin-top:24px;font-weight:600;color:#3d446e}
+#palette .checks{max-width:680px;margin:28px auto 0;text-align:left}
+.palette-head{max-width:640px}
 .checks div{display:flex;gap:12px;align-items:flex-start}.checks i{flex:0 0 26px;height:26px;border-radius:50%;background:#ffe9f1;color:var(--pink);display:grid;place-items:center;font-style:normal;font-weight:900}
-.phone{width:min(340px,100%);margin:auto;background:#11142b;border-radius:48px;padding:12px;box-shadow:0 34px 70px rgba(22,34,77,.30);transform:rotate(2deg)}
-.screen{background:#fff;border-radius:38px;overflow:hidden;min-height:590px;position:relative}
+.phone{width:min(320px,92vw);margin:auto;background:#11142b;border-radius:48px;padding:12px;box-shadow:0 34px 70px rgba(22,34,77,.30);transform:rotate(2deg)}
+.screen{background:#fff;border-radius:38px;overflow:hidden;position:relative}
 .notch{width:104px;height:26px;background:#11142b;border-radius:0 0 16px 16px;margin:auto}
 .screen-in{padding:18px 20px 24px;text-align:center}
 .screen-in img{height:38px;width:auto;margin:4px auto 10px}
@@ -150,7 +152,7 @@ a.badge{text-decoration:none;color:var(--ink)}
 .gift h2 em{color:#ffd166}.gift .intro{color:#ffd9e7}
 .gift-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .gift .btn{background:#fff;color:var(--pink);border-color:#fff}.gift .btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
-.cert{background:#fff;color:var(--ink);border-radius:24px;padding:34px;text-align:center;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cert{background:#fff;color:var(--ink);border-radius:24px;padding:34px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.25)}
 .cert img{height:58px;width:auto;margin:auto}
 .cert .for{letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;font-weight:900;color:var(--muted);margin:20px 0 6px}
 .cert h3{font-size:38px}.cert h3 em{color:var(--pink)}
@@ -166,12 +168,15 @@ summary:after{content:"+";position:absolute;right:6px;top:16px;font-family:var(-
 details[open] summary:after{content:"–"}
 details p{color:var(--muted);padding:0 30px 24px 2px;max-width:44em}
 .insta{text-align:center}
-.insta .handle{font-family:var(--serif);font-size:clamp(32px,6vw,58px);color:var(--pink);text-decoration:none;display:inline-block;margin:16px 0 12px;padding:6px 0;word-break:break-word}
+.insta .handle{font-family:var(--serif);font-size:clamp(32px,6vw,58px);color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;gap:14px;margin:16px 0 12px;padding:6px 0;word-break:break-word}
+.insta .handle svg{width:.92em;height:.92em;flex:none}
 footer{background:var(--ink);color:#c7cdea;padding:56px 0 120px}
 .foot{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
 footer img{height:64px;width:auto;background:#fff;border-radius:16px;padding:8px 14px}
 footer a{color:#fff;font-weight:800;text-decoration:none;display:inline-block;padding:6px 0}
-footer .col{display:grid;gap:2px;font-size:15px;align-content:start}
+footer .col{display:grid;gap:6px;font-size:15.5px;align-content:start}
+footer .col b{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+footer .col span{color:#c7cdea}
 .bar{display:none}
 
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
@@ -211,7 +216,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .shop-card b{color:var(--pink);font-size:15px}
 .gift-steps{list-style:none;margin:6px 0 30px;padding:0;display:grid;gap:16px;counter-reset:g;max-width:31em}
 .gift-steps li{counter-increment:g;position:relative;padding-left:50px;color:#ffe3ee;font-size:16.5px;min-height:34px}
-@media(max-width:560px){.insta h2{font-size:32px;line-height:1.18}.kit-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr;gap:12px}.shop-card{padding:14px}.shop-card h3{font-size:23px}.makeup-photos{gap:11px;padding:4px 2px 18px}.makeup-photos figure{padding:6px 6px 3px;border-radius:14px}.makeup-photos figure:last-child{transform:rotate(1.4deg) translateY(12px)}.makeup-photos figcaption{font-size:12px;padding:8px 3px 5px;gap:6px}}
+.gift-steps li b{color:#fff}
 .gift-steps li:before{content:counter(g);position:absolute;left:0;top:-2px;width:35px;height:35px;border-radius:50%;background:#fff;color:var(--pink);display:grid;place-items:center;font-weight:900}
 .contact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px;text-align:left}
 .contact-row>div,.contact-row>a{border:1.5px solid var(--line);border-radius:24px;padding:24px 26px;text-decoration:none;display:block;background:#fff}
@@ -236,9 +241,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  .makeup-moment{grid-template-columns:1fr;padding:26px 24px 28px;gap:24px}
  .kit-grid,.shop-grid{grid-template-columns:1fr 1fr}
  .contact-row{grid-template-columns:1fr}
+ .foot{flex-direction:column;gap:30px}
  .path{padding:22px}.path ol{display:grid;gap:12px}
 }
-@media(max-width:560px){.kit-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr;gap:12px}.shop-card{padding:14px}.shop-card h3{font-size:23px}.makeup-photos{gap:11px;padding:4px 2px 18px}.makeup-photos figure{padding:6px 6px 3px;border-radius:14px}.makeup-photos figure:last-child{transform:rotate(1.4deg) translateY(12px)}.makeup-photos figcaption{font-size:12px;padding:8px 3px 5px;gap:6px}}
+@media(max-width:560px){.insta h2{font-size:32px;line-height:1.18}.kit-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr;gap:12px}.shop-card{padding:14px}.shop-card h3{font-size:23px}.makeup-photos{gap:11px;padding:4px 2px 18px}.makeup-photos figure{padding:6px 6px 3px;border-radius:14px}.makeup-photos figure:last-child{transform:rotate(1.4deg) translateY(12px)}.makeup-photos figcaption{font-size:12px;padding:8px 3px 5px;gap:6px}}
 @media(max-width:1120px){.nav nav{display:none}.nav .btn{margin-left:auto}}
 @media(max-width:900px){
  .nav nav{display:none}.nav .btn{margin-left:auto}.nav .logo{height:44px}
@@ -252,7 +258,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  .gallery figcaption{font-size:12.5px;padding:8px 4px 6px;gap:6px}
  .gallery figcaption span{display:none}
  .party-cta{padding:26px 24px}.party-cta .btn{margin-left:0;width:100%}
- .phone{transform:none}.cert{transform:rotate(-1deg)}.ctas .btn{flex:1}
+ .phone{transform:none}.ctas .btn{flex:1}
  .bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
  .bar .btn{flex:1;padding:12px 8px;font-size:15px}
 }
@@ -268,7 +274,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <div class="hero"><div class="wrap hero-grid">
  <div>
-  <span class="place"><i></i> Downtown Highland Park · upstairs above ENAZ Boutique</span>
+  <span class="place"><i></i> Downtown Highland Park</span>
   <h1>Find the colors that make you <em>glow.</em></h1>
   <p class="lede">Hi, I’m <b>Sarah</b>! I do in-person color analysis in my studio in Highland Park. In 90 minutes you’ll know your exact season, your best makeup and metals, and you’ll leave with your colors <b>right on your phone</b>.</p>
   <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span> <a href="https://g.page/r/CW9zk3VVwEa3EBM" target="_blank" rel="noopener" aria-label="Read all 78 five-star Shades of Hue reviews on Google">78 five-star Google reviews</a> <span>· 260+ clients · 16 seasons</span></div>
@@ -315,8 +321,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <section class="book" id="book"><div class="wrap">
  <p class="kicker" style="color:#ffd166">Ways to book</p>
- <h2>Come alone, bring your girls,<br>or make it a <em>party.</em></h2>
- <p class="intro">Every full session includes your physical color strip, your digital palette on your phone, and your makeup guide. Included, not an add-on.</p>
+ <h2>Solo, for two,<br>or a <em>party.</em></h2>
+ <p class="intro">Every full session includes your physical color strip, your digital palette on your phone, and your makeup guide.</p>
  <div class="cards">
   <article class="card">
    <div class="top" style="background:linear-gradient(90deg,#0d8b8b,#5bbcb5,#cdeae6)"></div>
@@ -329,15 +335,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <span class="tag">Better together</span>
    <div class="top" style="background:linear-gradient(90deg,#8e1147,#e84a7f,#ffb3cb)"></div>
    <h3>For Two</h3><p class="who">Mothers and daughters, sisters, best friends · 2 hours</p>
-   .checks{display:grid;gap:12px;margin-top:24px;font-weight:600;color:#3d446e}#palette .checks{max-width:680px;margin:28px auto 0;text-align:left}.palette-head{max-width:640px}
-   <ul><li>Two full analyses, side by side</li><li>Watch each other transform (this is the best part)</li><li>A color strip and phone palette each</li><li>Makeup guides for both seasons</li><li>Your own private session in my studio</li></ul>
+   <div class="price">$600 <small>for both of you</small></div><p class="dep">$100 deposit reserves your spot</p>
+   <ul><li>Two full analyses, side by side</li><li>Watch each other get draped</li><li>A color strip and phone palette each</li><li>Makeup guides for both seasons</li><li>Your own private session in my studio</li></ul>
    <a class="btn" href="https://calendly.com/sarahweil19" target="_blank" rel="noopener">Book for two</a>
   </article>
   <article class="card">
    <div class="top" style="background:linear-gradient(90deg,#b4471a,#e8b04b,#f7dfae)"></div>
    <h3>Color Parties</h3><p class="who">Birthdays, girls’ nights, friend groups, boutique events · 3 or more</p>
    <div class="price">$150 <small>per person</small></div><p class="dep">30 minutes each · your main season</p>
-   <ul><li>All of you draped, one reveal at a time. Pure joy from start to finish</li><li>Undertone plus Spring, Summer, Autumn or Winter</li><li>Color strip and digital palette each</li><li>Makeup guide included</li><li><b>In my Highland Park studio, or I’ll bring the drapes to you</b> anywhere on the North Shore for a $100 travel fee. Farther away? Just ask.</li></ul>
+   <ul><li>Everyone gets draped, one reveal at a time</li><li>Undertone plus Spring, Summer, Autumn or Winter</li><li>Color strip and digital palette each</li><li>Makeup guide included</li><li><b>In my Highland Park studio, or I’ll bring the drapes to you</b> anywhere on the North Shore for a $100 travel fee. Farther away? Just ask.</li></ul>
    <a class="btn ghost" href="mailto:shadesofhueofficial@gmail.com?subject=Color%20party%20with%20Shades%20of%20Hue">Plan a party</a>
   </article>
  </div>
@@ -347,7 +353,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <p class="kicker">Optional add-on</p>
    <h3>Add the <em>color fan</em></h3>
    <p>Your season in real swatches you can flip through, filled with your best colors, makeup colors, fabric colors, your metals and more. Keep it in your bag for shopping, closet cleanouts and makeup counters.</p>
-
   </div>
   <div class="addon-price"><b>$40</b><span>add it on</span></div>
  </article>
@@ -356,14 +361,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <section id="leave-with"><div class="wrap">
  <p class="kicker">The take-home kit</p>
  <h2>You leave with <em>all of it.</em></h2>
- <p class="intro">No scribbled notes, no “I’ll email you something someday.” Everything below goes home with you the same day, and almost all of it is simply included.</p>
+ <p class="intro">Everything below goes home with you the same day, and almost all of it is included.</p>
  <div class="kit-grid">
-<article class="kit-item">
+  <article class="kit-item">
    <div class="kit-viz"><img class="kit-photo" loading="lazy" src="assets/kit-strip-hand.jpg" alt="Sarah holding four real color strips fanned out, one for each main season"></div>
    <span class="chip">Included</span>
    <h3>Your color strip</h3>
-   <p>A physical strip of your season’s colors for your bag. Hold it up to anything, anywhere. No battery required.</p>
-<article class="kit-item">
+   <p>A physical strip of your season’s colors for your bag. Hold it up to anything while you shop.</p>
+  </article>
+  <article class="kit-item">
    <div class="kit-viz" style="background:#fff"><img class="kit-photo" style="object-fit:contain" loading="lazy" src="assets/kit-palette-phones.jpg" alt="The True Spring digital palette on two phones, ready to take shopping"></div>
    <span class="chip">Included</span>
    <h3>Your palette on your phone</h3>
@@ -373,7 +379,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <div class="kit-viz" style="background:#fff"><div style="text-align:center;padding:18px"><div style="font-family:var(--serif);font-style:italic;font-size:30px;color:var(--pink);line-height:1.1">Two guides,</div><div style="font-family:var(--serif);font-size:22px;color:var(--ink);margin-top:6px">yours to keep</div><div style="margin-top:14px;font-weight:700;font-size:14.5px;color:#454c74;line-height:1.9">Palette guide<br>Makeup guide</div></div></div>
    <span class="chip">Included</span>
    <h3>Your guides</h3>
-<p>Included: a palette guide for your exact season and a makeup guide made for it, with real products you can actually go buy. Neutrals, metals and hair direction too.</p>
+   <p>Included: a palette guide for your exact season and a makeup guide made for it, with real products you can actually go buy. Neutrals, metals and hair direction too.</p>
   </article>
   <article class="kit-item">
    <div class="kit-viz"><img class="kit-photo" style="object-position:50% 50%" loading="lazy" src="assets/kit-fan.jpg" alt="A True Summer color fan open on the studio table, its swatch cards fanned out behind the cover"></div>
@@ -390,7 +396,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <p class="kicker" style="color:#8a5c00">Real clients, real flags</p>
    <h2>This is what a<br>color party <em>looks like.</em></h2>
   </div>
-  <p class="intro">No stock photos, I promise. These are actual Shades of Hue parties, in living rooms and in my studio. The reveals happen one friend at a time, nobody stops smiling, and you all go home holding your seasons.</p>
+  <p class="intro">Color parties in action.</p>
  </div>
  <div class="gallery">
   <figure><img loading="lazy" src="assets/img-14-party-seven-women-fireplace.jpg" alt="Seven women at a house color party, four standing and three kneeling, holding up bright, warm and cool striped color flags"><figcaption><i style="background:#c4007a"></i>Seven friends, flags up, seasons found<span>At home</span></figcaption></figure>
@@ -413,18 +419,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 </div></section>
 
 
-<section id="palette"><div class="wrap palette-grid">
- <div>
+<section id="palette"><div class="wrap">
+ <div class="palette-head">
   <p class="kicker">The part clients use every day</p>
   <h2>Your colors live<br>on your <em>phone.</em></h2>
   <p class="intro">Not a PDF you’ll lose. Before you leave the studio, I’ll show you how to save your palette to your home screen, right next to your apps.</p>
-  <div class="seasonbtns" id="seasonBtns" role="group" aria-label="Preview a season"></div>
-  <p id="seasonNote"></p>
-  <div class="checks">
-   <div><i>✓</i><span><b>Tap any color and it fills your whole screen</b>, so you can hold it right up to the sweater in the store.</span></div>
-   <div><i>✓</i><span><b>Dozens of real shades</b> for your exact season, neutrals included.</span></div>
-   <div><i>✓</i><span><b>Included with your session.</b> Other places charge extra for digital. I don’t.</span></div>
-  </div>
  </div>
  <div>
   <div class="phone"><div class="screen">
@@ -439,13 +438,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   </div></div>
   <p class="try">Go ahead, tap one. That’s really how it works.</p>
  </div>
+ <div class="checks">
+  <div><i>✓</i><span><b>Tap any color and it fills your whole screen</b>, so you can hold it right up to the sweater in the store.</span></div>
+  <div><i>✓</i><span><b>Dozens of real shades</b> for your exact season, neutrals included.</span></div>
+  <div><i>✓</i><span><b>Included with your session.</b> Other places charge extra for digital. I don’t.</span></div>
+ </div>
 </div></section>
 
 <section class="reviews" id="reviews"><div class="wrap">
  <div class="bigstars" aria-hidden="true">★★★★★</div>
  <div class="score">5.0 <em>stars</em></div>
- <h2 style="font-size:clamp(28px,4vw,40px)">78 Google reviews, and counting.</h2>
- <p class="intro" style="margin:16px auto 0">Moms and daughters, sisters, best friends and whole color parties, from all over the North Shore.</p>
+ <h2 style="font-size:clamp(28px,4vw,40px)">78 five-star reviews on Google.</h2>
+ <p class="intro" style="margin:16px auto 0">Moms and daughters, sisters, best friends and whole color parties, from all over Chicagoland and across the country.</p>
  <div class="stats">
   <div><b>260+</b><span>clients draped</span></div>
   <div><b>16</b><span>seasons, not 4</span></div>
@@ -459,15 +463,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <section id="about"><div class="wrap split">
  <figure class="mom">
   <img loading="lazy" src="assets/img-11-07a96598f7.jpg" alt="Sarah cheek to cheek with her mom, both smiling, her mom in a bold magenta top, Sarah in a softer pale sweater">
-  <figcaption><b>My mom and me</b><span>Her brights, my softer tones. Same photo, different seasons.</span></figcaption>
+  <figcaption><b>My mom and me</b><span>Her brights, my softer tones. Same photo, different seasons. She is my inspiration for all of this.</span></figcaption>
   <div class="strip" aria-hidden="true"></div>
  </figure>
  <div>
   <p class="kicker">Meet Sarah</p>
   <h2>My mom shined in brights.<br>I’m <em>softer.</em></h2>
   <p>That’s the whole thing, really. The colors that made my mom light up a room wash me out, and the ones that make me look like myself would have bored her to tears. <b>Neither of us was wrong. We were just different seasons.</b></p>
-  <p>I’m a Highland Park mom of three, trained with Tatum Mae, and I’ve draped more than 260 clients. I carry my mom with me in this work every single day, and I think she’d be pretty proud of this little room full of color.</p>
-  <p>Come sit in the chair. It’s fun, I promise.</p>
+  <p>My mom is my inspiration for all of this. She is the reason I started Shades of Hue. I carry her with me in this work every single day, in every drape and every reveal, and I think she would be really, really proud of this little room full of color.</p>
+  <p>I’m a Highland Park mom of three, trained with Tatum Mae, and I’ve draped more than 260 clients.</p>
+  <p>Come sit in the chair.</p>
   <p class="sig">xo, Sarah</p>
  </div>
 </div></section>
@@ -475,13 +480,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <section class="studio"><div class="wrap split">
  <div>
   <p class="kicker">The studio</p>
-  <h2>Upstairs above<br>a <em>boutique.</em></h2>
-  <p>My studio is its own little room upstairs at 444 Central, right above ENAZ Boutique, so ENAZ is the easiest landmark when you’re finding me. <b>Your appointment happens entirely in the studio:</b> you sit in my chair, we drape, and you leave knowing exactly what to look for wherever you shop.</p>
+  <h2>A little room<br>full of <em>color.</em></h2>
+  <p>My studio is its own little room in downtown Highland Park. When you book, I’ll send you the address, directions and parking, so finding me is easy. <b>Your appointment happens entirely in the studio:</b> you sit in my chair, we drape, and you leave knowing exactly what to look for wherever you shop.</p>
   <p>Right in downtown Highland Park, easy to get to from all over the North Shore.</p>
  </div>
  <div class="studio-card">
   <h3>Shades of Hue Studio</h3>
-  <p class="addr">444 Central Ave<br>Upstairs above ENAZ Boutique<br>Highland Park, IL 60035</p>
+  <p class="addr">Downtown<br>Highland Park, IL</p>
   <p style="color:var(--muted);font-size:15.5px"><b style="color:var(--ink)">By appointment only</b>, so the room is all yours. Exact directions and parking land in your inbox as soon as your deposit does.</p>
   <div class="towns"><span>Highland Park</span><span>Lake Forest</span><span>Northbrook</span><span>Glenview</span><span>Wilmette</span><span>Deerfield</span><span>Winnetka</span><span>Glencoe</span><span>Chicago</span></div>
  </div>
@@ -505,7 +510,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   <img src="assets/img-02-2afdd36b03.png" alt="">
   <p class="for">A gift for</p>
   <h3>Someone you <em>love</em></h3>
-  <p>A full color analysis with Sarah<br>Highland Park, upstairs above ENAZ</p>
+  <p>A full color analysis with Sarah<br>Highland Park</p>
   <div class="strip"></div>
   <p>Personalized with their name, every time</p>
  </div>
@@ -533,7 +538,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <h3>Winter</h3><p>Cool, clear and bold. True red, fuchsia and icy brights.</p><b>Shop Winter makeup ↗</b>
   </a>
  </div>
- <p class="fine">Not sure which one you are? That is literally my favorite problem to solve. <a href="#book" style="color:var(--pink);text-underline-offset:3px;padding:6px 0">Come sit in the chair.</a></p>
+ <p class="fine">Not sure which one you are? That’s what the draping is for. <a href="#book" style="color:var(--pink);text-underline-offset:3px;padding:6px 0">Come sit in the chair.</a></p>
 </div></section>
 
 <section id="faq"><div class="wrap faq">
@@ -543,9 +548,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  <details><summary>Why in person? Can’t I just send a photo?</summary><p>I don’t do virtual, and that is on purpose. Screens and lighting change everything, but real drapes under your real face don’t lie. You get to watch the difference happen with your own eyes. It’s also way more fun.</p></details>
  <details><summary>What if I’m between seasons?</summary><p>That’s exactly why I use 16 seasons instead of 4, and why we drape instead of quiz. If you truly live on a border, we’ll talk through where you shine brightest.</p></details>
  <details><summary>How does the deposit work?</summary><p>A $50 deposit by Venmo or Zelle reserves a solo session, $100 for two. As soon as it lands, you’ll get exact directions to the studio, parking and your prep guide.</p></details>
- <details><summary>Where exactly are you, and where do I park?</summary><p>Downtown Highland Park, 444 Central Ave, in my studio upstairs above ENAZ Boutique. ENAZ is the easiest landmark when you’re finding me. Exact directions and parking land in your inbox as soon as your deposit does, so you will never be wandering Central Ave guessing. Sessions are by appointment only, so the room is all yours.</p></details>
+ <details><summary>Where exactly are you, and where do I park?</summary><p>Downtown Highland Park. When you book, I’ll send you the studio address, exact directions and parking, so you will never be wandering around guessing. Sessions are by appointment only, so the room is all yours.</p></details>
  <details><summary>Will you travel to me?</summary><p>For color parties, yes! I’ll bring the drapes to you anywhere on the North Shore for a $100 travel fee, and if you’re farther away, just ask. Solo and for Two sessions happen in my Highland Park studio, where everything is set up just for you.</p></details>
- <details><summary>Is shopping part of the session?</summary><p>No. Your appointment is a draping session in my studio upstairs. ENAZ downstairs makes the studio easy to find, but shopping there isn’t included. You’ll leave with your color strip, phone palette and makeup guide, ready to shop on your own anywhere.</p></details>
+ <details><summary>Is shopping part of the session?</summary><p>No. Your appointment is a draping session in my studio. You’ll leave with your color strip, phone palette and makeup guide, ready to shop on your own anywhere.</p></details>
  <details><summary>What if my favorite color isn’t in my palette?</summary><p>Then we find your version of it. Almost every color exists in almost every season, it just changes temperature and softness. You’re not giving colors up. You’re finally getting the right ones.</p></details>
  <details><summary>Will I end up on Instagram?</summary><p>Only if you want to. I love a good reveal, but your session is yours, and nothing gets posted without your okay.</p></details>
  <details><summary>Can I give this as a gift?</summary><p>Yes, and people do all the time. $325 covers a full session, $600 covers a session for two, or choose any amount toward a session. I personalize each certificate and email it to you to print or share.</p></details>
@@ -553,15 +558,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <section class="insta"><div class="wrap">
  <p class="kicker">The fun stuff lives here</p>
- <h2>Client reveals, color swaps,<br>red carpet looks and what to<br>buy in your colors</h2>
- <a class="handle" href="https://www.instagram.com/shadesofhue.studio" target="_blank" rel="noopener">@shadesofhue.studio</a>
+ <h2>Client reveals, color swaps, red carpet looks and what to buy in your colors</h2>
+ <a class="handle" href="https://www.instagram.com/shadesofhue.studio" target="_blank" rel="noopener" aria-label="Shades of Hue on Instagram, @shadesofhue.studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg>@shadesofhue.studio</a>
  <p class="intro" style="margin:0 auto 28px">Watch real clients find their season, then come find yours.</p>
  <a class="btn" href="https://calendly.com/sarahweil19" target="_blank" rel="noopener">Book your session</a>
  <div class="contact-row" id="contact">
   <a href="https://calendly.com/sarahweil19" target="_blank" rel="noopener">
    <h3>Book online</h3>
    <p>Fastest way in. Pick a time for a solo session or for two, and I’ll take it from there.</p>
-   <span class="go">calendly.com/sarahweil19 ↗</span>
+   <span class="go">Book on Calendly ↗</span>
   </a>
   <a href="mailto:shadesofhueofficial@gmail.com">
    <h3>Email me</h3>
@@ -570,7 +575,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   </a>
   <div>
    <h3>The studio</h3>
-   <p>444 Central Ave, upstairs above ENAZ Boutique, Highland Park, IL 60035.</p>
+   <p>Downtown Highland Park, IL. The studio address comes with your booking.</p>
    <span class="go" style="color:#096e6e">By appointment only</span>
   </div>
  </div>
@@ -594,8 +599,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <div class="strip" aria-hidden="true"></div>
 <footer><div class="wrap foot">
  <img src="assets/img-02-2afdd36b03.png" alt="Shades of Hue">
- <div class="col"><b style="color:#fff">Studio</b><span>444 Central Ave</span><span>Above ENAZ Boutique</span><span>Highland Park, IL 60035</span><span>By appointment only</span></div>
- <div class="col"><b style="color:#fff">Book</b><a href="https://calendly.com/sarahweil19" target="_blank" rel="noopener">Solo and for Two</a><a href="#gift">Gift certificates</a><a href="mailto:shadesofhueofficial@gmail.com?subject=Color%20party">Color parties</a><a href="#shop">Shop my colors</a></div>
+ <div class="col"><b style="color:#fff">Studio</b><span>Downtown Highland Park, IL</span><span>Address given when you book</span><span>By appointment only</span></div>
  <div class="col"><b style="color:#fff">Say hi</b><a href="https://www.instagram.com/shadesofhue.studio" target="_blank" rel="noopener">@shadesofhue.studio</a><a href="mailto:shadesofhueofficial@gmail.com">shadesofhueofficial@gmail.com</a><a href="https://g.page/r/CW9zk3VVwEa3EBM" target="_blank" rel="noopener">★★★★★ 78 Google reviews ↗</a></div>
 </div></footer>
 
@@ -618,22 +622,17 @@ var SEASONS={
  "Bright Spring":{note:"Warm, bright and alive. Coral, turquoise, sunny yellow and clear green. You can wear the fun stuff.",
   colors:[["Sunny Yellow","#f6c90e"],["Coral","#ff6f4d"],["Turquoise","#0fb5ae"],["Clear Green","#1fa855"],["Warm Pink","#ff5c8a"],["Tangerine","#f07d12"],["Bright Teal","#008f8c"],["Watermelon","#f23d5e"],["Lime","#a8c81a"],["Warm Navy","#1e3a6e"],["Peach","#ffb38a"],["Poppy","#e83a1e"]]}
 };
-var btns=document.getElementById("seasonBtns"),grid=document.getElementById("grid"),
-    note=document.getElementById("seasonNote"),title=document.getElementById("phoneSeason"),
+var grid=document.getElementById("grid"),
+    title=document.getElementById("phoneSeason"),
     fill=document.getElementById("fill"),fillName=document.getElementById("fillName");
 function show(name){
-  var s=SEASONS[name];title.textContent=name;note.textContent=s.note;grid.innerHTML="";fill.classList.remove("on");
-  btns.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.textContent===name?"true":"false");});
+  var s=SEASONS[name];title.textContent=name;grid.innerHTML="";fill.classList.remove("on");
   s.colors.forEach(function(pair){
     var b=document.createElement("button");b.style.background=pair[1];b.setAttribute("aria-label",pair[0]);
     b.addEventListener("click",function(){fill.style.background=pair[1];fillName.textContent=pair[0]+"  ·  "+pair[1].toUpperCase();fill.classList.add("on");});
     grid.appendChild(b);
   });
 }
-Object.keys(SEASONS).forEach(function(name){
-  var b=document.createElement("button");b.textContent=name;b.setAttribute("aria-pressed","false");
-  b.addEventListener("click",function(){show(name);});btns.appendChild(b);
-});
 document.getElementById("fillClose").addEventListener("click",function(){fill.classList.remove("on");});
 fill.addEventListener("click",function(e){if(e.target===fill)fill.classList.remove("on");});
 show("True Autumn");
