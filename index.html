@@ -217,6 +217,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .shop-card h3{font-size:28px}
 .shop-card p{color:var(--muted);font-size:14.5px;margin:7px 0 16px}
 .shop-card b{color:var(--pink);font-size:15px}
+.shop-links{display:flex;gap:8px 18px;flex-wrap:wrap}
+.shop-links a{color:var(--pink);font-weight:700;font-size:15px;text-decoration:none;padding:8px 0;display:inline-block}
 .gift-steps{list-style:none;margin:6px 0 30px;padding:0;display:grid;gap:16px;counter-reset:g;max-width:31em}
 .gift-steps li{counter-increment:g;position:relative;padding-left:50px;color:#ffe3ee;font-size:16.5px;min-height:34px}
 .gift-steps li b{color:#fff}
@@ -514,25 +516,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <section id="shop"><div class="wrap">
  <p class="kicker">Shop my colors</p>
- <h2>Already know your season?<br><em>Shop it.</em></h2>
- <p class="intro">Explore my curated ShopMy collections featuring clothing, makeup and accessories for your color season. I regularly share new finds from favorite brands to make shopping your colors easier.</p>
+ <h2>Shop Your <em>Season</em></h2>
+ <p class="intro">Discover handpicked clothing, accessories and makeup in your most flattering colors. Select your color season below to explore my curated collections.</p>
  <div class="shop-grid">
-  <a class="shop-card" href="https://shopmy.us/shop/collections/6928706" target="_blank" rel="noopener" aria-label="Shop Spring on ShopMy">
+  <div class="shop-card">
    <div class="swatches" data-colors="#f6c90e,#ff6f4d,#ff5c8a,#0fb5ae" aria-hidden="true"></div>
-   <h3>Spring</h3><p>Warm, clear and sunny. Coral, peach and a golden glow.</p><b>Shop Spring ↗</b>
-  </a>
-  <a class="shop-card" href="https://shopmy.us/shop/collections/6928691" target="_blank" rel="noopener" aria-label="Shop Summer on ShopMy">
+   <h3>Spring</h3><p>Warm, clear and sunny. Coral, peach and a golden glow.</p><div class="shop-links"><a href="https://shopmy.us/shop/collections/6928706" target="_blank" rel="noopener" aria-label="Shop Spring clothing on ShopMy">Shop Clothing</a><a href="https://shopmy.us/shop/collections/6571447" target="_blank" rel="noopener" aria-label="Shop Spring makeup on ShopMy">Shop Makeup</a></div>
+  </div>
+  <div class="shop-card">
    <div class="swatches" data-colors="#a9c6e2,#e3a7b8,#b96a8a,#5b6f9e" aria-hidden="true"></div>
-   <h3>Summer</h3><p>Cool, soft and rosy. Mauve, rose and sea glass.</p><b>Shop Summer ↗</b>
-  </a>
-  <a class="shop-card" href="https://shopmy.us/shop/collections/6928698" target="_blank" rel="noopener" aria-label="Shop Autumn on ShopMy">
+   <h3>Summer</h3><p>Cool, soft and rosy. Mauve, rose and sea glass.</p><div class="shop-links"><a href="https://shopmy.us/shop/collections/6928691" target="_blank" rel="noopener" aria-label="Shop Summer clothing on ShopMy">Shop Clothing</a><a href="https://shopmy.us/shop/collections/6571442" target="_blank" rel="noopener" aria-label="Shop Summer makeup on ShopMy">Shop Makeup</a></div>
+  </div>
+  <div class="shop-card">
    <div class="swatches" data-colors="#c99a1d,#d97a1f,#a63d1c,#55662f" aria-hidden="true"></div>
-   <h3>Autumn</h3><p>Warm, rich and earthy. Rust, olive and camel.</p><b>Shop Autumn ↗</b>
-  </a>
-  <a class="shop-card" href="https://shopmy.us/shop/collections/6928701" target="_blank" rel="noopener" aria-label="Shop Winter on ShopMy">
+   <h3>Autumn</h3><p>Warm, rich and earthy. Rust, olive and camel.</p><div class="shop-links"><a href="https://shopmy.us/shop/collections/6928698" target="_blank" rel="noopener" aria-label="Shop Autumn clothing on ShopMy">Shop Clothing</a><a href="https://shopmy.us/shop/collections/6571446" target="_blank" rel="noopener" aria-label="Shop Autumn makeup on ShopMy">Shop Makeup</a></div>
+  </div>
+  <div class="shop-card">
    <div class="swatches" data-colors="#c8102e,#c4007a,#123a9e,#14151c" aria-hidden="true"></div>
-   <h3>Winter</h3><p>Cool, clear and bold. True red, fuchsia and icy brights.</p><b>Shop Winter ↗</b>
-  </a>
+   <h3>Winter</h3><p>Cool, clear and bold. True red, fuchsia and icy brights.</p><div class="shop-links"><a href="https://shopmy.us/shop/collections/6928701" target="_blank" rel="noopener" aria-label="Shop Winter clothing on ShopMy">Shop Clothing</a><a href="https://shopmy.us/shop/collections/6571438" target="_blank" rel="noopener" aria-label="Shop Winter makeup on ShopMy">Shop Makeup</a></div>
+  </div>
  </div>
 </div></section>
 
