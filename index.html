@@ -152,8 +152,9 @@ a.badge{text-decoration:none;color:var(--ink)}
 .gift h2 em{color:#ffd166}.gift .intro{color:#ffd9e7}
 .gift-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .gift .btn{background:#fff;color:var(--pink);border-color:#fff}.gift .btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
-.cert{background:#fff;color:var(--ink);border-radius:24px;padding:34px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cert{background:#fff;color:var(--ink);border-radius:24px;padding:0;overflow:hidden;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.25)}
 .cert img{height:58px;width:auto;margin:auto}
+.cert img.cert-img{width:100%;height:auto;display:block;margin:0}
 .cert .for{letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;font-weight:900;color:var(--muted);margin:20px 0 6px}
 .cert h3{font-size:38px}.cert h3 em{color:var(--pink)}
 .cert p{color:var(--muted);font-size:14.5px;margin-top:12px}
@@ -481,7 +482,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  <div class="studio-card">
   <h3>Shades of Hue Studio</h3>
   <p class="addr">Downtown<br>Highland Park, IL</p>
-  <p style="color:var(--muted);font-size:15.5px"><b style="color:var(--ink)">By appointment only</b>, so the room is all yours. Exact directions and parking land in your inbox as soon as your deposit does.</p>
   <div class="towns"><span>Highland Park</span><span>Lake Forest</span><span>Northbrook</span><span>Glenview</span><span>Wilmette</span><span>Deerfield</span><span>Winnetka</span><span>Glencoe</span><span>Chicago</span></div>
  </div>
 </div></section>
@@ -500,13 +500,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   <a class="btn" href="mailto:shadesofhueofficial@gmail.com?subject=Gift%20certificate%20please!&amp;body=Hi%20Sarah!%0A%0AI%27d%20love%20a%20Shades%20of%20Hue%20gift%20certificate.%0A%0AWho%20it%27s%20for%3A%20%0AAmount%20(%24325%20full%20session%2C%20%24600%20for%20two%2C%20or%20another%20amount)%3A%20%0AOccasion%3A%20%0A%0AThank%20you!">Email me for a certificate</a>
   <p class="fine" style="color:#ffd9e7">Last minute? Email me anyway. I’ll do my best to turn it around fast.</p>
  </div>
- <div class="cert" aria-hidden="true">
-  <img src="assets/img-02-2afdd36b03.png" alt="">
-  <p class="for">A gift for</p>
-  <h3>Someone you <em>love</em></h3>
-  <p>A full color analysis with Sarah<br>Highland Park</p>
-  <div class="strip"></div>
-  <p>Personalized with their name, every time</p>
+ <div class="cert">
+  <img class="cert-img" src="assets/gift-certificate.jpg" alt="Shades of Hue gift certificate: A Gift For You, a personal color analysis experience, 90 minute session">
  </div>
 </div></section>
 
@@ -532,7 +527,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <h3>Winter</h3><p>Cool, clear and bold. True red, fuchsia and icy brights.</p><b>Shop Winter makeup ↗</b>
   </a>
  </div>
- <p class="fine">Not sure which one you are? That’s what the draping is for. <a href="#book" style="color:var(--pink);text-underline-offset:3px;padding:6px 0">Book a session.</a></p>
 </div></section>
 
 <section id="faq"><div class="wrap faq">
@@ -540,11 +534,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  <h2 style="margin-bottom:30px">The questions<br>I hear <em>most.</em></h2>
  <details open><summary>What do I do to prepare?</summary><p>Come with a clean face, no makeup and jewelry off, so we’re seeing you and not your bronzer. That’s honestly most of it. I’ll send you a little prep guide when you book.</p></details>
  <details><summary>Why in person? Can’t I just send a photo?</summary><p>I don’t do virtual, and that is on purpose. Screens and lighting change everything. Real drapes under your face show you the truth. You get to watch the difference happen with your own eyes. It’s also way more fun.</p></details>
- <details><summary>What if I’m between seasons?</summary><p>That’s exactly why I use 16 seasons instead of 4, and why we drape instead of quiz. If you truly live on a border, we’ll talk through where you shine brightest.</p></details>
- <details><summary>How does the deposit work?</summary><p>A $50 deposit by Venmo or Zelle reserves a solo session, $100 for two. As soon as it lands, you’ll get exact directions to the studio, parking and your prep guide.</p></details>
+ <details><summary>What if I color or highlight my hair?</summary><p>That’s completely fine. For part of the session your hair is covered, so we can see your natural coloring clearly. Then we uncover it, and I’ll show you the hair colors that suit your season best, so you know what to ask for at the salon.</p></details>
+ <details><summary>What if I don’t fit neatly into one color season?</summary><p>That’s one of the benefits of the 16-season color analysis system. It allows for more subtle differences in undertone, depth and intensity than the traditional four-season approach. Through in-person draping, we’ll identify your most flattering season and explore any crossover colors from neighboring palettes that also work beautifully for you.</p></details>
+ <details><summary>How does the deposit work?</summary><p>A $50 deposit by Venmo or Zelle reserves a solo session, $100 for two. The deposit goes towards your session. As soon as it lands, you’ll get exact directions to the studio, parking and your prep guide.</p></details>
  <details><summary>Where exactly are you, and where do I park?</summary><p>Downtown Highland Park. When you book, I’ll send you the studio address, exact directions and parking, so you will never be wandering around guessing. Sessions are by appointment only, so the room is all yours.</p></details>
  <details><summary>Will you travel to me?</summary><p>For color parties, yes! I’ll bring the drapes to you for a $100 travel fee, and if you’re farther away, just ask. Solo and for Two sessions happen in my Highland Park studio, where everything is set up just for you.</p></details>
- <details><summary>Is shopping part of the session?</summary><p>No. Your appointment is a draping session in my studio. You’ll leave with your color strip, phone palette and makeup guide, ready to shop on your own anywhere.</p></details>
+ <details><summary>Does my color analysis include a shopping experience?</summary><p>Your session focuses on discovering your most flattering colors through personalized, in-person draping. While shopping is not included, you’ll leave with a physical color strip, digital palette and personalized makeup guide, giving you the tools and confidence to shop for clothing, makeup and accessories on your own.</p></details>
  <details><summary>What if my favorite color isn’t in my palette?</summary><p>Then we find your version of it. Almost every color exists in almost every season, it just changes temperature and softness. You’re not giving colors up. You’re finally getting the right ones.</p></details>
  <details><summary>Will I end up on Instagram?</summary><p>Only if you want to. I love a good reveal, but your session is yours, and nothing gets posted without your okay.</p></details>
  <details><summary>Can I give this as a gift?</summary><p>Yes, and people do all the time. $325 covers a full session, $600 covers a session for two, or choose any amount toward a session. I personalize each certificate and email it to you to print or share.</p></details>
