@@ -571,16 +571,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <section id="ask" style="max-width:760px;margin:0 auto;padding:24px 20px 64px">
 <h2 style="text-align:center">How can I help?</h2>
 <p style="text-align:center">Have a question about color analysis, booking a session or planning a special event? I’d love to hear from you!</p>
-<!-- Formspree endpoint to be added after Sarah verifies shadesofhueofficial@gmail.com. Until then this opens the visitor's email app, prefilled. -->
-<form id="contact-form" action="mailto:shadesofhueofficial@gmail.com" method="post" enctype="text/plain" style="display:grid;gap:12px;margin-top:20px">
+<form id="contact-form" action="https://formsubmit.co/shadesofhueofficial@gmail.com" method="post" style="display:grid;gap:12px;margin-top:20px">
+<input type="hidden" name="_subject" value="New message from shades-of-hue.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
 <label>Name <input required name="name" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc"></label>
 <label>Email address <input required type="email" name="email" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc"></label>
 <label>I’m interested in: <select name="topic" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc"><option>Individual Color Analysis</option><option>Duo Color Analysis</option><option>Private Color Parties</option><option>Corporate &amp; Special Events</option><option>Gift Certificates</option><option>General inquiry</option></select></label>
 <label>Your message <textarea required name="message" rows="5" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc"></textarea></label>
 <button class="btn" type="submit">Send message</button>
-<p style="font-size:.9em;text-align:center">This opens your email app, already filled in. Prefer email directly? <a href="mailto:shadesofhueofficial@gmail.com">shadesofhueofficial@gmail.com</a></p>
 </form></section>
-<script>document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);location.href='mailto:shadesofhueofficial@gmail.com?subject='+encodeURIComponent(f.get('topic')+' - Shades of Hue')+'&body='+encodeURIComponent('Hi Sarah!\n\n'+f.get('message')+'\n\n'+f.get('name')+'\n'+f.get('email'));});</script>
 </main>
 <div class="strip" aria-hidden="true"></div>
 <footer><div class="wrap foot">
