@@ -184,7 +184,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .path{margin-top:20px;border:1.5px solid var(--line);border-radius:26px;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
 .path .t{font-family:var(--serif);font-size:26px;line-height:1.1}
 .path .t em{color:var(--pink)}
-.path ol{list-style:none;display:flex;flex-wrap:wrap;gap:12px 30px;margin:0;padding:0;counter-reset:p;color:#454c74;font-weight:700;font-size:15.5px;flex:1}
+.path ol{list-style:none;display:flex;flex-wrap:wrap;gap:12px 30px;margin:0;padding:0;counter-reset:p;color:#454c74;font-weight:400;font-size:15.5px;flex:1}.path li b{font-weight:800;color:var(--ink)}
 .path li{counter-increment:p;padding-left:38px;position:relative;min-height:28px;display:flex;align-items:center}
 .path li:before{content:counter(p);position:absolute;left:0;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13.5px;font-weight:900}
 .kit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
@@ -243,7 +243,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  .kit-grid,.shop-grid{grid-template-columns:1fr 1fr}
  .contact-row{grid-template-columns:1fr}
  .foot{flex-direction:column;gap:20px}footer{padding:40px 0 104px}footer .col{gap:3px}footer a{padding:3px 0}
- .path{padding:22px}.path ol{display:grid;gap:12px}
+ .path{padding:22px}.path ol{display:grid;gap:20px}.path li{display:block;padding-left:44px;min-height:34px}.path li:before{width:34px;height:34px;font-size:15px;top:0}
 }
 @media(max-width:560px){.insta h2{font-size:32px;line-height:1.18}.kit-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr;gap:12px}.shop-card{padding:14px}.shop-card h3{font-size:23px}.makeup-photos{gap:11px;padding:4px 2px 18px}.makeup-photos figure{padding:6px 6px 3px;border-radius:14px}.makeup-photos figure:last-child{transform:rotate(1.4deg) translateY(12px)}.makeup-photos figcaption{font-size:12px;padding:8px 3px 5px;gap:6px}}
 @media(max-width:1120px){.nav nav{display:none}.nav .btn{margin-left:auto}}
@@ -315,9 +315,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  <div class="path">
   <p class="t">Booking is <em>easy.</em></p>
   <ol>
-   <li><b>Choose your appointment</b><br>Select a date and time through Calendly.</li>
-   <li><b>Secure your reservation</b><br>Submit a $50 deposit for an individual color analysis or $100 for a duo via Venmo or Zelle. Your deposit is applied toward your session total.</li>
-   <li><b>Get ready for your session</b><br>Receive a confirmation email with studio directions, parking information and everything you need to know before your appointment.</li>
+   <li><b>Choose your session</b><br>Select an individual or duo session and choose a date and time through my online calendar.</li>
+   <li><b>Secure your appointment</b><br>Submit a $50 deposit for an individual session or $100 for a duo via Venmo or Zelle. Your deposit goes toward your session total.</li>
+   <li><b>Get ready for your colors</b><br>Receive a confirmation email with studio directions, parking information and your preparation guide.</li>
+  </ol>
+  <a class="btn" href="https://calendly.com/sarahweil19" target="_blank" rel="noopener" style="margin-top:6px">Book Your Session</a>
   </ol>
  </div>
 </div></section>
