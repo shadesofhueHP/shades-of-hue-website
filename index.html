@@ -434,7 +434,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
    <div class="notch"></div>
    <div class="screen-in">
     <img src="assets/img-02-2afdd36b03.png" alt="">
-    <h3 id="phoneSeason">True Autumn</h3>
+    <h3 id="phoneSeason">True Summer</h3>
     <p class="sub">Tap a color to shop with it</p>
     <div class="grid" id="grid"></div>
    </div>
@@ -609,7 +609,8 @@ var RAINBOW=["#f2c230","#e87e1c","#d63a2f","#c2185b","#8e2a8f","#3b3f9e","#1d5fa
 document.querySelectorAll(".strip").forEach(function(s){RAINBOW.forEach(function(c){var i=document.createElement("i");i.style.background=c;s.appendChild(i);});});
 document.querySelectorAll("[data-colors]").forEach(function(el){el.dataset.colors.split(",").forEach(function(c){var i=document.createElement("i");i.style.background=c;el.appendChild(i);});});
 var SEASONS={
- "True Autumn":{note:"Warm, rich and earthy. Rust, olive, camel, teal and plum. If fall leaves look like they were made for you, start here.",
+ "True Summer":{note:"Cool, soft and muted. Rose, cornflower, periwinkle, soft aqua and gentle navy.",
+  colors:[["Soft White","#e8e3e5"],["Pale Cool Pink","#f2beda"],["Soft Rose","#de7a9b"],["Raspberry Rose","#e06490"],["Pale Aqua","#9adfd8"],["Cool Teal","#4fb2a7"],["Soft Jade","#57bcae"],["Muted Sky Blue","#8ab8d6"],["Cornflower Blue","#5d95dd"],["Soft Periwinkle","#a8b2ea"],["Soft Lavender","#b8b8e8"],["Soft Navy","#34425e"]]}, "True Autumn":{note:"Warm, rich and earthy. Rust, olive, camel, teal and plum. If fall leaves look like they were made for you, start here.",
   colors:[["Camel","#c19a5b"],["Ochre","#cc7a1a"],["Paprika","#a63d1c"],["Deep Terracotta","#8f3a20"],["Olive","#6b6b2e"],["Moss","#55662f"],["Warm Teal","#14655f"],["Spiced Apricot","#d98a5a"],["Mustard","#c99a1d"],["Warm Plum","#6e3049"],["Chocolate","#4e2e1c"],["Cream","#f0e0c4"]]},
  "True Winter":{note:"Cool, clear and high contrast. True red, cobalt, emerald, fuchsia, black and icy white. Nothing muted, nothing shy.",
   colors:[["Icy White","#eef2f8"],["True Red","#c8102e"],["Fuchsia","#c4007a"],["Cobalt","#123a9e"],["Emerald","#00694f"],["Royal Purple","#4b1e8f"],["Black","#14151c"],["Hot Pink","#e6007e"],["Sapphire","#0a2a6b"],["Icy Blue","#c9dcf2"],["Magenta","#a4005c"],["Charcoal","#33363f"]]},
@@ -631,5 +632,5 @@ function show(name){
 }
 document.getElementById("fillClose").addEventListener("click",function(){fill.classList.remove("on");});
 fill.addEventListener("click",function(e){if(e.target===fill)fill.classList.remove("on");});
-show("True Autumn");
+show("True Summer");
 </script></body></html>
